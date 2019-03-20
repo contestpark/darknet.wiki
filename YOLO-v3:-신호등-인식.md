@@ -16,6 +16,8 @@ YOLO를 설치하기에 앞서, 필요한 프로그램을 먼저 설치해야 �
 웬만하면 3.x버전으로 다운받아 주세요.
 
 
+***
+
 ## 2. YOLO v3 다운 및 설치
 설치하고자 하는 프로그램을 용도에 맞게 모두 설치하셨다면 다음 명령어를 통해 YOLO를 다운 받습니다.
 
@@ -45,6 +47,8 @@ YOLO의 설치는 모두 끝났습니다.
 configuration file들은 /cfg 폴더에 모두 들어가 있습니다.
 
 참고: [https://pjreddie.com/darknet/yolo/](https://pjreddie.com/darknet/yolo/)
+
+***
 
 ## 3. 사진 및 동영상 예제
 예시를 위해 pre-trained weight file을 받아봅니다.
@@ -82,8 +86,14 @@ YOLO에서는 detection의 threshold값을 바꿀 수 있는데, YOLO의 기본�
 ./darknet detector demo cfg/coco.data cfg/yolov3.cfg yolov3.weights 비디오_파일_주소
 ```
 
+***
+
 ## 4. 데이터 만들기
 
+***
+
 ## 5. 데이터 학습시키기
+
+***
 
 ## 6. 학습된 데이터로 detect해보기
